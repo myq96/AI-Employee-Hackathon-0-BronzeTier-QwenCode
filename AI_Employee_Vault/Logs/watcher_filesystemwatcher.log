@@ -1,0 +1,10 @@
+2026-03-15 00:40:17,853 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 00:40:17,854 - FilesystemWatcher - INFO - Watching drop folder: AI_Employee_Vault\Inbox\Drop
+2026-03-15 00:40:17,857 - FilesystemWatcher - INFO - FilesystemWatcher started. Waiting for files...
+2026-03-15 00:40:17,858 - FilesystemWatcher - INFO - Drop files into: AI_Employee_Vault\Inbox\Drop
+2026-03-15 00:43:57,156 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 00:43:57,156 - FilesystemWatcher - INFO - Watching drop folder: AI_Employee_Vault\Inbox\Drop
+2026-03-15 00:43:57,161 - FilesystemWatcher - INFO - FilesystemWatcher started. Waiting for files...
+2026-03-15 00:43:57,162 - FilesystemWatcher - INFO - Drop files into: AI_Employee_Vault\Inbox\Drop
+2026-03-15 00:47:04,104 - FilesystemWatcher - INFO - New file detected: test_file.md
+2026-03-15 00:47:04,132 - FilesystemWatcher - INFO - Created metadata file: FILE_test_file.md

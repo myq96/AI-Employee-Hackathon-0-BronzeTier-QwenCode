@@ -1,0 +1,17 @@
+# AI Employee Vault - Python Dependencies
+# Bronze Tier Requirements
+
+# File system watching (for Filesystem Watcher)
+watchdog>=4.0.0
+
+# Optional: For future Gmail integration
+# google-auth>=2.0.0
+# google-auth-oauthlib>=1.0.0
+# google-auth-httplib2>=0.1.0
+# google-api-python-client>=2.0.0
+
+# Optional: For future WhatsApp integration
+# playwright>=1.40.0
+
+# Optional: For MCP server development
+# mcp>=0.1.0
