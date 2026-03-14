@@ -144,9 +144,9 @@ class Orchestrator:
         self.logger.info('Triggering Qwen Code...')
 
         try:
-            # Build the qwen command - Qwen uses positional prompt, no --cwd option
-            # We'll change working directory when running the command
-            cmd = f'qwen "{prompt}"'
+            # Build the qwen command with -y flag for automatic tool approval
+            # Qwen uses positional prompt, -y enables YOLO mode for auto-approval
+            cmd = f'qwen -y "{prompt}"'
 
             # Run qwen code in the vault directory
             result = subprocess.run(

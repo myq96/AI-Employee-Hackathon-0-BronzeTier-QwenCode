@@ -7,12 +7,12 @@ status: active
 
 ## 🎯 Quick Status
 
-| Metric | Value | Status |
-|--------|-------|--------|
-| Pending Tasks | 2 | ⚠️ 2 pending |
-| Awaiting Approval | 0 | ✅ Clear |
-| Tasks Completed Today | 0 | - |
-| Tasks Completed This Week | 0 | - |
+| Metric                    | Value | Status       |
+| ------------------------- | ----- | ------------ |
+| Pending Tasks             | 0     | ✅ Clear      |
+| Awaiting Approval         | 0     | ✅ Clear      |
+| Tasks Completed Today     | 2     | ✅ Done       |
+| Tasks Completed This Week | 2     | ✅ Done       |
 
 ## 📥 Inbox Summary
 
